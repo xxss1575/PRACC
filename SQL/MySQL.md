@@ -15,24 +15,37 @@
   - U(Updata) 수정, 변경
   - D(Delete) 삭제
 
-(CREATE)데이터 베이스 생성법: CREATE DATABASE 데이터베이스이름;
-(Delete) 삭제법 삭제법은 두가지로 나눠진다 테이블에 있는 컬럼(데이터)만 삭제가능한 Delete 객체, 테이블, 데이터베이스 전체 삭제가 가능한 DROP이 있다 
-- 사용법: DROP 삭제할 데이터 (테이블 or 데이터베이스 or 객체 등등..);
+(CREATE 생성) 데이터 베이스 생성
+사용법 : CREATE DATABASE 데이터베이스이름;
+
+(Read)
+
+(UpData)
+
+(Delete) Delete는 테이블에 있는 컬럼(데이터)만 삭제가능하다
+사용법: DELETE FROM [표 이름]
+        WHERE [찾을 칸 제목] = [지울 값];
+
+표 이름, 찾을 칸 제목은 내가 정한 데이터베이스 이름, 그 안에 있는 또 다른 데이터를 묻는거다
+Delete는 데이터 안에 있는 데이터를 지우는것이다
+
 
 (SQL을 사용할땐 맨 뒤에 ;를 붙여서 코드가 끝났음을 알려줘야한다 거의 상시 붙여주면 된다)
 
 # SQL 동작하는법
 
-- 1. 일단 첫번째로 SQL 동작할수있는 이유는 SQL에서 Show databases;사용하면 나오는
-1. information_schema (메타데이터 관련정보 제공)
+1. 일단 첫번째로 SQL 동작할수있는 이유는 SQL에서 Show databases;(DB 조회용)사용하면 나오는
+ (1. information_schema (메타데이터 관련정보 제공))
 
 2. mysql
-(1.서버 사용자의 계정, 권한 정보 저장)
-(2.시스템 관련 레벨정보 저장)
+ (1.서버 사용자의 계정, 권한 정보 저장)
+ (2.시스템 관련 레벨정보 저장)
 
-3. performance_schema (서버 사용 성능 및 모니터링을 위한 정보 저장)
+3. performance_schema
+ (1. 서버 사용 성능 및 모니터링을 위한 정보 저장)
 
-4. sys (performance_schema의 데이터를 단순화), (성능 분석을 위한 사용자 편의성 제공)
+5. sys
+ (1. performance_schema의 데이터를 단순화), (성능 분석을 위한 사용자 편의성 제공)
 
 - 이 5개의 Database를 기반으로 돌아간다
 - 그리고 SQL에서 코드가 작성된 문장을 쿼리(query)라고 부른다
