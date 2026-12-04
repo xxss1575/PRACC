@@ -48,7 +48,7 @@ CREATE TABLE 테이블명 (
 
    PRIMARY KEY (칼람명)
 );
-
+여기서 말하는 자료형은 정수형인지(INTEGER), 문자열인지(VARCHAR()) SQL한테 말해줘야한다 
 
 - 3. SHOW(쇼): 현재 있는 모든 데이터베이스를 조회해준다
 사용법: SHOW DATABASE; 
