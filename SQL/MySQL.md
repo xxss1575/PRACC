@@ -54,7 +54,13 @@ CREATE TABLE 테이블명 (
 사용법: SHOW DATABASE; 
 
 
-# SQL이 동작할수있는 기능들
+- 4. DESC 데이터베이스 안에 있는 테이블의 구조를 알려준다
+사용법: DESC 테이블이름;
+조회를 하면 Field(내가 정한 이름), Type(정수형인지, 문자열인지), Null(값이 없어도 되는지에 대한 여부), Key(대표성을 가진 컬럼), Default(입력값이 없다면 기본으로 설정할 값) 이렇게 뜨게 된다
+
+
+
+# SQL의 기반
 
 - 확인법 : SHOW DATABASE;
  (1. information_schema (메타데이터 관련정보 제공))
