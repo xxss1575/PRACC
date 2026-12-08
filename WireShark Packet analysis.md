@@ -19,7 +19,23 @@ Dst Port: 53 (53번인 이유는 가장 기본적으로 사용하는 설정이�
 DNS는 사람이 읽기 쉬운 도메인 이름을 IP 주소로 변환해 주는 시스템이다
 
 Query: 요청
-Responese: 응답
+Response: 응답
+
+- Response 데이터 종류
+
+항목	                의미
+Questions	     요청한 질문 개수	
+Answer RRs	실제 답변 레코드 개수	
+Authority RRs	권한 서버 관련 레코드 개수	
+Additional RRs	추가 정보 레코드 개수
+
+- 여기서 나오는 RRs의 뜻은 Resource Records DNS에 저장되는 정보 단위라고 생각하면 된다
+
+
+
+
+
+
 
 -----------
 
