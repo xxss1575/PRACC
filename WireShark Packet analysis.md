@@ -31,6 +31,14 @@ Additional RRs	추가 정보 레코드 개수
 
 - 여기서 나오는 RRs의 뜻은 Resource Records DNS에 저장되는 정보 단위라고 생각하면 된다
 
+- Query 데이터 종류
+
+- Transaction ID: 요청과 응답을 연결하기 위한 식별 번호 (패킷을 뜯어봤을때 서로 같은게 있다면 짝이라고 보면 된다)
+- Standard query: 일반적인 DNS 조회 요청
+- Questions: 0: 질문의 개수
+- Answer RRs: 0: 응답 데이터의 개수
+
+
 
 
 
