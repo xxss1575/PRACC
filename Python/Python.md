@@ -54,6 +54,16 @@ str(2)
 
 # 비교 연산자
 
+# 데이터 정리법
+
+1. enumerate
+2. index
+
+for 번호, 값 in enumerate(리스트):
+
+- enumerate, index의 차이는 enumerate는 뭐 순서 안 따지고 계산 없이 그냥 내려오는 지나가는 사람마다 순서대로 번호를 붙여주는거고
+index는 맨 앞줄부터 얘가 맨 앞에 있네? 얘는 중간에 있네? 이러면서 따져가면서 계산해가기에 굳이 복잡한 데이터표가 아니면 enumerate나 for, in을 통해 데이터를 정리 하는거면 충분하다
+
 
 
 
