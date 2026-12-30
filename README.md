@@ -1,4 +1,4 @@
 # PRACC
-My Python, C, SQL Data Repository
+i don know
 
-Python 데이터베이스, 해킹공부
+gg
